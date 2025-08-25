@@ -1,0 +1,76 @@
+.post {
+    width: 100%;
+    background-color: white;
+    box-sizing: border-box;
+    border-radius: 3px;
+}
+
+.post_header {
+    margin: 5px;
+}
+
+.post_header img {
+    width: 100%;
+}
+
+.post_content {
+    text-align: left;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 10px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(105, 118, 139, 0.3);
+    box-sizing: border-box;
+}
+
+.post_actions {
+    width: 100%;
+    border-bottom: 1px solid rgba(105, 118, 139, 0.3);
+    box-sizing: border-box;
+}
+
+.post_actions i {
+    margin-right: 5px;
+}
+
+.post_actions button {
+    width: 50%;
+    color: rgb(105, 118, 139);
+    background-color: transparent;
+}
+
+.post_actions button:hover {
+    border: 0px solid transparent;
+}
+
+.post_change {
+    background-color: rgb(68, 105, 174);
+    border-radius: 3px;
+    color: white;
+    font-size: 12px;
+    line-height: 12px;
+    margin: 10px;
+}
+
+.post_delete {
+    background-color: rgb(176, 69, 70);
+    border-radius: 3px;
+    color: white;
+    font-size: 12px;
+    line-height: 12px;
+    margin: 10px;
+}
+
+.post_buttons {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+}
+
+.post_comment {
+    width: 100%;
+}
+
+.post_comment img {
+    width: 100%;
+}

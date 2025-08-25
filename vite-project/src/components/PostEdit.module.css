@@ -1,0 +1,91 @@
+.post_edit {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    background-color: white;
+}
+
+.post_edit_header {
+    display: flex;
+    width: 100%;
+    background-color: rgb(232, 234, 237);
+    border-bottom: 1px solid rgba(105, 118, 139, 0.3);
+}
+
+.post_edit_header button {
+    display: flex;
+    width: 10%;
+    align-self: end;
+    background-color: transparent;
+}
+
+.post_edit_header button i {
+    color: gray
+}
+
+.post_edit_header div {
+    display: flex;
+    width: 90%;
+    align-self: end;
+    font-weight: 900;
+}
+
+.post_edit form {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+.post_edit form i {
+    display: flex;
+    align-self: end;
+    margin-right: 10px;
+    font-size: 20px;
+    color: rgba(105, 118, 139, 0.5);
+}
+
+.post_edit_footer {
+    display: flex;
+    border-top: 1px solid rgba(105, 118, 139, 0.3);
+    background-color: rgb(232, 234, 237);
+    flex-direction: column;
+}
+
+.post_edit_footer button {
+    display: flex;
+    background-color: rgb(68, 105, 174);
+    color: white;
+    align-self: end;
+    margin: 5px;
+    font-size: 14px;
+    line-height: 15px;
+    border-radius: 3px;
+}
+
+.post_edit_menu {
+    width: 100%;
+}
+
+.post_edit_menu img {
+    width: 100%;
+}
+
+.post_edit textarea {
+    width: 80%;
+    display: flex;
+    border: none;
+    margin: 5px;
+    resize: none;
+    padding-top: 15px;
+}
+
+.user_img {
+    width: 60px;
+    height: 60px;
+    display: flex;
+}
+
+.form_content {
+    width: 100%;
+    display: flex;
+}
